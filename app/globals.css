@@ -1,0 +1,74 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ink: #0b0d10;
+  --color-charcoal: #12151b;
+  --color-ivory: #f7f3ea;
+  --color-paper: #fffcf6;
+  --color-lantern: #d33a2c;
+  --color-lantern-deep: #a92a22;
+  --color-jade: #1f6f5b;
+  --color-jade-deep: #13473b;
+  --color-gold: #c8a24a;
+  --color-text-light: #f4efe6;
+  --color-text-dark: #111318;
+  --color-muted-dark: rgba(244, 239, 230, 0.72);
+  --color-muted-light: rgba(17, 19, 24, 0.65);
+  --color-border-dark: rgba(244, 239, 230, 0.12);
+  --color-border-light: rgba(17, 19, 24, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-ink);
+  color: var(--color-text-light);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(211, 58, 44, 0.35);
+  color: var(--color-text-light);
+}
+
+.container-shell {
+  width: min(1160px, 92vw);
+  margin: 0 auto;
+}
+
+.section-pad {
+  padding: 96px 0;
+}
+
+@media (max-width: 768px) {
+  .section-pad {
+    padding: 72px 0;
+  }
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md bg-lantern px-[18px] py-3 text-sm font-medium text-text-light transition duration-200 ease-smooth hover:bg-lantern-deep;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-md border border-border-dark px-[18px] py-3 text-sm font-medium text-text-light transition duration-200 ease-smooth hover:border-lantern hover:text-text-light;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-md border px-2.5 py-1 text-[11px] uppercase tracking-[0.18em];
+}
+
+.menu-rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-border-light), transparent);
+}
